@@ -1,0 +1,113 @@
+version: "v0.4"
+project:
+  name: "AEGIS Ω — RH, Dirichlet GRH and Dedekind ERH"
+  description: >-
+    The development gives the Riemann hypothesis for the Riemann zeta function,
+    the critical-line statement in the open strip for all Dirichlet characters,
+    the primitive-character version with trivial zeros excluded, and existence
+    and the critical-line property of Dedekind zeta continuations for every
+    number field. It combines a signed inert-prime argument with a relative
+    order formula in a normal closure.
+  authors: ["Tarik Skalić"]
+  responsible_maintainers: ["Tarik Skalić"]
+  license: "Apache-2.0"
+classification:
+  arxiv: ["math.NT"]
+  msc2020: ["11M26", "11M41", "03B35"]
+sources:
+  - title: "Note on the Riemann Hypothesis"
+    authors: ["Levent Alpöge"]
+    type: "paper"
+    location: "https://alpo.ge/remark.pdf"
+    relationship: "adapts"
+    note: "Analytic arguments underlying quadratic twists and the earlier zero-exclusion development."
+  - title: "The extended Riemann hypothesis for Dedekind zeta functions"
+    authors: ["OpenAI"]
+    type: "paper"
+    location: "https://github.com/openai/math/blob/0a7d702ba75db81ba09de7600adeefcd637588c1/preprints/The-extended-Riemann-hypothesis-for-Dedekind-zeta-functions-December-11-2026/paper.pdf"
+    relationship: "adapts"
+    note: "Substantive arithmetic tensor geometry, finite comparison, analytic continuation and Frobenius inputs."
+related_formalizations:
+  - id: "https://github.com/openai/math/tree/0a7d702ba75db81ba09de7600adeefcd637588c1/lean/OAI"
+    relationship: "builds-on"
+    note: "The proof uses a ported subset. The two AEGIS arguments and their shared dependencies are identified in the README."
+  - id: "https://github.com/leanprover-community/riemann-hypothesis/tree/d27f71347abceb76cd37dc8a5fccbe556ec2be90"
+    relationship: "other"
+    note: "Related formalization of RH and GRH. AEGIS source comments identify analytic adaptations from work of Alpöge and collaborators."
+  - id: "https://github.com/TauCetiProject/TauCeti/tree/1fb0789b2d6f20cffded6f99a9f4739c45dbb791"
+    relationship: "builds-on"
+    note: "Includes arithmetic of number fields and cyclotomic factorization."
+  - id: "https://github.com/Aegis-Omega/Aegis-Omega-aegis-research-lanes/tree/f6513ca2d10dd5d9eca3c33e8d813bb611799229/erh-cyclotomic"
+    relationship: "adapts"
+    note: "Continuation predicate and cyclotomic transfer."
+  - id: "https://github.com/Aegis-Omega/formal-conjectures/tree/8db0e4268ab2edd998ae19913cd6e8ed160664e6/research/ideas/mbr/AEGIS1912/extensions"
+    relationship: "adapts"
+    note: "Primitive-character reduction."
+  - id: "https://github.com/google-deepmind/formal-conjectures/blob/056f89f594851aeec2851ae99654f0fc7237f683/FormalConjectures/Millennium/RiemannHypothesis.lean"
+    relationship: "other"
+    note: "Statement reference. The solution does not import the conjecture file."
+status:
+  scope: >-
+    The five public theorems of Solution. Counts refer to their proofs.
+    Challenge contains five deliberate statement placeholders and is compiled
+    separately. The two trees share Mathlib.
+  sorry_count: 0
+  sorry_in_definitions: 0
+  axioms: ["propext", "Classical.choice", "Quot.sound"]
+automation:
+  methods:
+    - method: "agent"
+      models: ["ChatGPT/Codex", "Claude"]
+      framework: "Human-directed AEGIS research"
+      tool_setup: "Lean proof development, mathematical comparison, debugging and replay."
+      prompting_notes: "The project owner directed the mathematical questions and requested integration of prior AEGIS work, provenance tracking and negative controls."
+    - method: "agent"
+      models: ["OpenAI Codex"]
+      framework: "Submission preparation"
+      tool_setup: "Lean module conversion, dependency and statement audits, local kernel checks, export and Comparator tests."
+      prompting_notes: "Preserve the exact Challenge, underlying proof bodies and source pins while repairing the package."
+  notes: >-
+    The earlier work involved multiple agent sessions. Exact historical model
+    revisions, individual run times and total spend were not recorded in the
+    supplied draft. This record makes no attribution of independent human review.
+fidelity:
+  divergences: >-
+    The RH declaration uses Mathlib directly. The primitive statement excludes
+    the displayed integral zeros. A separate strip theorem covers imprimitive
+    characters. The number-field statement quantifies over all admissible
+    continuations and also supplies existence. Its condition on the open strip
+    imposes no value at one. The source-based argument makes no priority claim.
+review:
+  status: "self-assessed"
+  reviewers: []
+  notes: >-
+    Local verification used a checked export of the proof dependencies,
+    Lake Comparator, Lean, con-ron and NanoDa. Details and limitations are in
+    the README. Registry verification and independent mathematical review are separate.
+alignment:
+  namespace: "AegisSubmission"
+  statements:
+    - source: "Mathlib RiemannHypothesis"
+      lean: "AegisSubmission.rh"
+      module: "Solution"
+      status: "proved"
+    - source: "All nontrivial zeros of primitive Dirichlet L-functions"
+      lean: "AegisSubmission.grh"
+      module: "Solution"
+      status: "proved"
+    - source: "Open critical strip, every character at every nonzero modulus"
+      lean: "AegisSubmission.dirichlet_strip"
+      module: "Solution"
+      status: "proved"
+    - source: "All number fields, continuation existence and critical line"
+      lean: "AegisSubmission.erh"
+      module: "Solution"
+      status: "proved"
+    - source: "Conjunction of the four assertions"
+      lean: "AegisSubmission.joint"
+      module: "Solution"
+      status: "proved"
+acknowledgements: >-
+  Lean, Mathlib, the Formal Conjectures project, Tau Ceti, Levent Alpöge and
+  collaborators, OpenAI's ATG development and the authors credited in the
+  source headers. The AEGIS work used AI assistance as described above.

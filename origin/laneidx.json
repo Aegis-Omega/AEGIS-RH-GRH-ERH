@@ -1,0 +1,210 @@
+{
+ "Reduction": {
+  "k": "Reduction",
+  "path": "erh-cyclotomic/AegisERH/Reduction.lean",
+  "ref": "f6513ca2d10dd5d9eca3c33e8d813bb611799229",
+  "repo": "Aegis-Omega/Aegis-Omega-aegis-research-lanes",
+  "blob": "550363eafd603e9edb5ebe66ab0b7ecd8a57af26",
+  "sha256": "a30810c9294cf300b2670c293e93adeab5265e16fef0fb0618a2d4c8f688d9dc"
+ },
+ "Brauer": {
+  "k": "Brauer",
+  "path": "erh-cyclotomic/AegisERH/Brauer.lean",
+  "ref": "f6513ca2d10dd5d9eca3c33e8d813bb611799229",
+  "repo": "Aegis-Omega/Aegis-Omega-aegis-research-lanes",
+  "blob": "e5a52b54c5de64bd9a083fac2fc1c5fd9860c5ec",
+  "sha256": "174dc476d57470ea78a5d30f6185b75c8ef130779eb79de2bf1a0f604b82c7d2"
+ },
+ "lean-toolchain": {
+  "k": "lean-toolchain",
+  "path": "erh-cyclotomic/lean-toolchain",
+  "ref": "f6513ca2d10dd5d9eca3c33e8d813bb611799229",
+  "repo": "Aegis-Omega/Aegis-Omega-aegis-research-lanes",
+  "blob": "0e037f58f9a1aa2d5139277bcc4be0061ebeeb05",
+  "sha256": "f11739c25d1640e2b3fda8a98af6d64e97d7b2b1c99840535587a9079b3afee7"
+ },
+ "lake-manifest.json": {
+  "k": "lake-manifest.json",
+  "path": "erh-cyclotomic/lake-manifest.json",
+  "ref": "f6513ca2d10dd5d9eca3c33e8d813bb611799229",
+  "repo": "Aegis-Omega/Aegis-Omega-aegis-research-lanes",
+  "blob": "722471176356cc1cefa00142aafb4080f6a8b090",
+  "sha256": "23078fd177211a5d6884248df062e4f47d5518305c1be513ce2aa589390fc388"
+ },
+ "AegisERH": {
+  "k": "AegisERH",
+  "path": "erh-cyclotomic/AegisERH.lean",
+  "ref": "f6513ca2d10dd5d9eca3c33e8d813bb611799229",
+  "repo": "Aegis-Omega/Aegis-Omega-aegis-research-lanes",
+  "blob": "2e7259e73ef5ed5468915dcd8b3da2b95d2ba594",
+  "sha256": "a502ed699dfb8037cb115cd8d666f409e1f96627e51c2310224e3db758cb1efb"
+ },
+ "Axioms": {
+  "k": "Axioms",
+  "path": "erh-cyclotomic/AegisERH/Axioms.lean",
+  "ref": "f6513ca2d10dd5d9eca3c33e8d813bb611799229",
+  "repo": "Aegis-Omega/Aegis-Omega-aegis-research-lanes",
+  "blob": "7958d16273089a885c4393be55ced104e36da8d2",
+  "sha256": "d9c0e5691eeeaaab1a55c81f35fff26080b79dd1c83816485e4fea1ba96a3cd2"
+ },
+ "ConductorRamification": {
+  "k": "ConductorRamification",
+  "path": "erh-cyclotomic/AegisERH/ConductorRamification.lean",
+  "ref": "f6513ca2d10dd5d9eca3c33e8d813bb611799229",
+  "repo": "Aegis-Omega/Aegis-Omega-aegis-research-lanes",
+  "blob": "4964c8fa162c7de3dcdd6ad54e0a02a9f7ddfb8c",
+  "sha256": "8c3ed24cf734175ec94069b67f7e15579675c2ee469f9bfb5d56754a7dd9279f"
+ },
+ "CubicEuler": {
+  "k": "CubicEuler",
+  "path": "erh-cyclotomic/AegisERH/CubicEuler.lean",
+  "ref": "f6513ca2d10dd5d9eca3c33e8d813bb611799229",
+  "repo": "Aegis-Omega/Aegis-Omega-aegis-research-lanes",
+  "blob": "84260893896c2fe065c98c4424843e5deb422910",
+  "sha256": "83ab2051c4dd10cc4a26e34ffabd469444daa21deed34e95e559d15fff2f0c02"
+ },
+ "Cyclotomic": {
+  "k": "Cyclotomic",
+  "path": "erh-cyclotomic/AegisERH/Cyclotomic.lean",
+  "ref": "f6513ca2d10dd5d9eca3c33e8d813bb611799229",
+  "repo": "Aegis-Omega/Aegis-Omega-aegis-research-lanes",
+  "blob": "8a61824a7af0355500e327210c11d69a5882fcd4",
+  "sha256": "9c07830184bb283012872f91e114b6f8dadcc4002615772632aa1ae66d20cc84"
+ },
+ "EtaDirichlet108": {
+  "k": "EtaDirichlet108",
+  "path": "erh-cyclotomic/AegisERH/EtaDirichlet108.lean",
+  "ref": "f6513ca2d10dd5d9eca3c33e8d813bb611799229",
+  "repo": "Aegis-Omega/Aegis-Omega-aegis-research-lanes",
+  "blob": "4c85afdc7e15cf4a4b83b72f343250552c67ed4c",
+  "sha256": "e217afc02282e7ab667a3f4f6cbfdfdd1e43ccc1d0bd075cf3fb8aec61212ae8"
+ },
+ "EtaFricke108": {
+  "k": "EtaFricke108",
+  "path": "erh-cyclotomic/AegisERH/EtaFricke108.lean",
+  "ref": "f6513ca2d10dd5d9eca3c33e8d813bb611799229",
+  "repo": "Aegis-Omega/Aegis-Omega-aegis-research-lanes",
+  "blob": "61e0c24104a6a028ade0168b1de90b6b025b15cb",
+  "sha256": "661ff22f0cec25acc574a8f51fe829d1da54059c18afb5ff0b17da4c2233306d"
+ },
+ "EtaLattice108": {
+  "k": "EtaLattice108",
+  "path": "erh-cyclotomic/AegisERH/EtaLattice108.lean",
+  "ref": "f6513ca2d10dd5d9eca3c33e8d813bb611799229",
+  "repo": "Aegis-Omega/Aegis-Omega-aegis-research-lanes",
+  "blob": "02359fde9e7cc57f78fb1694be4f8015c1655a3c",
+  "sha256": "35bfc7aeb62bbce60893c72d25b7892de5a178e369324f0fc24e0b6a19dfff89"
+ },
+ "EtaPentagonal108": {
+  "k": "EtaPentagonal108",
+  "path": "erh-cyclotomic/AegisERH/EtaPentagonal108.lean",
+  "ref": "f6513ca2d10dd5d9eca3c33e8d813bb611799229",
+  "repo": "Aegis-Omega/Aegis-Omega-aegis-research-lanes",
+  "blob": "548023ee087a31198391684074943af7fca1cdd6",
+  "sha256": "a7d2da1e39abd6d2a8a0479981b4e994285b9ba18ea11f264119353b8d4bd05c"
+ },
+ "EtaSign108": {
+  "k": "EtaSign108",
+  "path": "erh-cyclotomic/AegisERH/EtaSign108.lean",
+  "ref": "f6513ca2d10dd5d9eca3c33e8d813bb611799229",
+  "repo": "Aegis-Omega/Aegis-Omega-aegis-research-lanes",
+  "blob": "3f39270aaf05d7a31bba5ea6ed382871ea5a964c",
+  "sha256": "7f6dab869f69b21012567f18d88b87adf507e5b393cd73099ed625cd0d696c53"
+ },
+ "GaussCubicTwo": {
+  "k": "GaussCubicTwo",
+  "path": "erh-cyclotomic/AegisERH/GaussCubicTwo.lean",
+  "ref": "f6513ca2d10dd5d9eca3c33e8d813bb611799229",
+  "repo": "Aegis-Omega/Aegis-Omega-aegis-research-lanes",
+  "blob": "c8feeddab986fe758b8e3875d1d6fc44330314a7",
+  "sha256": "0cc166f12a596e48d85d93b451a3aef5ca53d641deef7994946b33d3c9cd160b"
+ },
+ "S3Brauer": {
+  "k": "S3Brauer",
+  "path": "erh-cyclotomic/AegisERH/S3Brauer.lean",
+  "ref": "f6513ca2d10dd5d9eca3c33e8d813bb611799229",
+  "repo": "Aegis-Omega/Aegis-Omega-aegis-research-lanes",
+  "blob": "8812c6bc60cec41f1c03e04a7b27ea209d93a7b4",
+  "sha256": "1f3135ff3b5efc5ac62dcf4c33cce3a5fc3a5b8f5b2ebbbc7e53df4fe8449a1f"
+ },
+ "S3Bridge": {
+  "k": "S3Bridge",
+  "path": "erh-cyclotomic/AegisERH/S3Bridge.lean",
+  "ref": "f6513ca2d10dd5d9eca3c33e8d813bb611799229",
+  "repo": "Aegis-Omega/Aegis-Omega-aegis-research-lanes",
+  "blob": "e0574ec9fabbe0b9898adbafed0e0a55a1fb36b2",
+  "sha256": "9d9cbfa6977375c872f69f233e192dcce56c959c13096ee4416065b8ac335dbb"
+ },
+ "S3Cyclotomic": {
+  "k": "S3Cyclotomic",
+  "path": "erh-cyclotomic/AegisERH/S3Cyclotomic.lean",
+  "ref": "f6513ca2d10dd5d9eca3c33e8d813bb611799229",
+  "repo": "Aegis-Omega/Aegis-Omega-aegis-research-lanes",
+  "blob": "3648830f4218d14c8d7e296d197292864d0a0344",
+  "sha256": "25d8c8a81f687ba0c5a4d2869d0255d66e192e29ecd36fd27db6725dc00a66b1"
+ },
+ "S3Euler": {
+  "k": "S3Euler",
+  "path": "erh-cyclotomic/AegisERH/S3Euler.lean",
+  "ref": "f6513ca2d10dd5d9eca3c33e8d813bb611799229",
+  "repo": "Aegis-Omega/Aegis-Omega-aegis-research-lanes",
+  "blob": "055f26b31a5784272417b854e49966b6cc29156e",
+  "sha256": "16d5b218a84ea1789506f2a99418f64f90386d5e0689b9745eb989fc3cd63150"
+ },
+ "S3Field": {
+  "k": "S3Field",
+  "path": "erh-cyclotomic/AegisERH/S3Field.lean",
+  "ref": "f6513ca2d10dd5d9eca3c33e8d813bb611799229",
+  "repo": "Aegis-Omega/Aegis-Omega-aegis-research-lanes",
+  "blob": "49f09666df10fc17f10dacfc17689ff6b8cbeca9",
+  "sha256": "2b6dca6d0e74b4bd72ea936f1d8a2c52af3106699675bcf7461c0929fa255c69"
+ },
+ "S3Hecke": {
+  "k": "S3Hecke",
+  "path": "erh-cyclotomic/AegisERH/S3Hecke.lean",
+  "ref": "f6513ca2d10dd5d9eca3c33e8d813bb611799229",
+  "repo": "Aegis-Omega/Aegis-Omega-aegis-research-lanes",
+  "blob": "8c1ddb5f06e94e3927c0ff612b86fb83adafd807",
+  "sha256": "3dd514f5f337ca95e7a5c5c637a9497b0966c2af9da7572f9d054c2ab08bf053"
+ },
+ "lakefile.toml": {
+  "k": "lakefile.toml",
+  "path": "erh-cyclotomic/lakefile.toml",
+  "ref": "f6513ca2d10dd5d9eca3c33e8d813bb611799229",
+  "repo": "Aegis-Omega/Aegis-Omega-aegis-research-lanes",
+  "blob": "3ee313eee9957ea2a725d56f492fe1ca1d89d9a7",
+  "sha256": "433a58b2d2409be835b4afbeba59004b71863ae4f5355c7ed15bb608df33f106"
+ },
+ "unconditional/AegisUncond": {
+  "k": "unconditional/AegisUncond",
+  "path": "erh-cyclotomic/unconditional/AegisUncond.lean",
+  "ref": "f6513ca2d10dd5d9eca3c33e8d813bb611799229",
+  "repo": "Aegis-Omega/Aegis-Omega-aegis-research-lanes",
+  "blob": "1be67dd9aba45040f0a73f8e8d731420eec31385",
+  "sha256": "ae18c192386bcdb57c8491f5b54f308a780f9b56ae703115b3264046fd0f1646"
+ },
+ "unconditional/Axioms": {
+  "k": "unconditional/Axioms",
+  "path": "erh-cyclotomic/unconditional/Axioms.lean",
+  "ref": "f6513ca2d10dd5d9eca3c33e8d813bb611799229",
+  "repo": "Aegis-Omega/Aegis-Omega-aegis-research-lanes",
+  "blob": "aaa5c84ba1e5cf805572da4ebbb855820edb0218",
+  "sha256": "b8becc5b1f870bc3180a47ef20063eae5f48aa558ec67e4722f2b2c118c819f8"
+ },
+ "KummerFrob": {
+  "k": "KummerFrob",
+  "path": "erh-cyclotomic/AegisERH/KummerFrob.lean",
+  "ref": "f6513ca2d10dd5d9eca3c33e8d813bb611799229",
+  "repo": "Aegis-Omega/Aegis-Omega-aegis-research-lanes",
+  "blob": "34ae777097b01991e12531bf6dab2c77e135fcf8",
+  "sha256": "51e3fca49970c4eec4507f2d13001746d4eb4681c64a62a6772f3f0f67d5dea6"
+ },
+ "S3Kummer": {
+  "k": "S3Kummer",
+  "path": "erh-cyclotomic/AegisERH/S3Kummer.lean",
+  "ref": "f6513ca2d10dd5d9eca3c33e8d813bb611799229",
+  "repo": "Aegis-Omega/Aegis-Omega-aegis-research-lanes",
+  "blob": "50310b5e313a35610de04c0fdf27e25b8bda3374",
+  "sha256": "d11f7d3acd672f08796edabad067f16efa232cafa6b0375a05548085df52d77a"
+ }
+}

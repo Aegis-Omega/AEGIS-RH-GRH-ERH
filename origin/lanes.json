@@ -1,0 +1,26 @@
+{
+ "AegisPrimitiveV1": {
+  "blob": "1de8d196e68417a26e552d3342d723bd6d431485",
+  "k": "AegisPrimitiveV1",
+  "path": "research/ideas/mbr/AEGIS1912/extensions/AegisPrimitiveV1.lean",
+  "ref": "8db0e4268ab2edd998ae19913cd6e8ed160664e6",
+  "repo": "Aegis-Omega/formal-conjectures",
+  "sha256": "e57715d40b3f08ab883c1b984223b95e9d69fdb764c4d208fc42597ff65af88c"
+ },
+ "Cyclotomic": {
+  "blob": "8a61824a7af0355500e327210c11d69a5882fcd4",
+  "k": "Cyclotomic",
+  "path": "erh-cyclotomic/AegisERH/Cyclotomic.lean",
+  "ref": "f6513ca2d10dd5d9eca3c33e8d813bb611799229",
+  "repo": "Aegis-Omega/Aegis-Omega-aegis-research-lanes",
+  "sha256": "9c07830184bb283012872f91e114b6f8dadcc4002615772632aa1ae66d20cc84"
+ },
+ "Reduction": {
+  "blob": "550363eafd603e9edb5ebe66ab0b7ecd8a57af26",
+  "k": "Reduction",
+  "path": "erh-cyclotomic/AegisERH/Reduction.lean",
+  "ref": "f6513ca2d10dd5d9eca3c33e8d813bb611799229",
+  "repo": "Aegis-Omega/Aegis-Omega-aegis-research-lanes",
+  "sha256": "a30810c9294cf300b2670c293e93adeab5265e16fef0fb0618a2d4c8f688d9dc"
+ }
+}
