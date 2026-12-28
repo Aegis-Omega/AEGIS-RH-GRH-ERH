@@ -18,3 +18,5 @@ jobs:
       options: '{"comparator_config_path":"comparator.json","authorization_relationship":"I am a responsible author or maintainer"}'
 
 # One authorized retry following the pinned workflow allowlist update.
+
+# One authorized retry after approving the pinned disk preparation action.
